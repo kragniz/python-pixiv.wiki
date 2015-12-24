@@ -1,0 +1,1 @@
+Documentation and other things about this python pivix api wrapper should live on the [pixiv python](https://pixiv.readthedocs.org) documentation page.
